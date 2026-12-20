@@ -1,0 +1,133 @@
+[
+ {
+  "key": "c1-google-fine",
+  "kicker": "GOOGLE \u00b7 FTC",
+  "cover": "Google will pay *$1 billion* over Gemini and kids",
+  "sub": "A record fine for breaking kids' privacy law.",
+  "slides": [
+   [
+    "What happened",
+    "The FTC says Google turned Gemini on by default for kids under 13, without clearly telling parents or getting their OK."
+   ],
+   [
+    "A record fine",
+    "It's the biggest amount ever paid under COPPA, the US law that says apps need a parent's permission before collecting a child's data."
+   ],
+   [
+    "What changes now",
+    "Parents and schools will be able to switch off AI features in Google Search and Gemini for kids. Google must also delete kids' data it collected without consent."
+   ]
+  ],
+  "source": "FTC announcement, Dec 16, 2026, via MediaPost and Sinclair",
+  "caption": "Google agreed to pay a record $1B after the FTC said Gemini was switched on for kids under 13 without parents' OK. Parents and schools will be able to turn the AI features off. Follow for daily AI news.\n#AI #Google #Gemini #TechNews",
+  "tiktok_title": "Google pays $1B over Gemini and kids"
+ },
+ {
+  "key": "c2-skydive",
+  "kicker": "OPENAI \u00b7 NEW",
+  "cover": "ChatGPT can now *use your Mac* for you",
+  "sub": "It's called Skydive, and it's fast.",
+  "slides": [
+   [
+    "What it is",
+    "You talk or type what you want. ChatGPT watches your screen, then clicks, types and switches between apps for you."
+   ],
+   [
+    "How fast",
+    "OpenAI says it's over 10x faster than ChatGPT's old computer use. In one test: about 2 minutes per task instead of 11."
+   ],
+   [
+    "Who gets it",
+    "Launched Dec 14 in the ChatGPT Mac app. For Pro users outside the EU, UK and Switzerland, and Business Premium users."
+   ],
+   [
+    "Safety check",
+    "It pauses and asks before risky steps, like sending a message or deleting files."
+   ]
+  ],
+  "source": "OpenAI, \u201cMeet Skydive\u201d, Dec 14, 2026. Speed figures are OpenAI's own tests.",
+  "caption": "ChatGPT can now drive your Mac: you talk, it clicks. OpenAI says Skydive is 10x+ faster than its old computer use. Would you let AI control your computer? Follow for daily AI news.\n#ChatGPT #OpenAI #AItools #Mac",
+  "tiktok_title": "ChatGPT can now use your Mac for you"
+ },
+ {
+  "key": "c3-gemini-agent",
+  "kicker": "GOOGLE GEMINI",
+  "cover": "Google's AI now *messages you first*",
+  "sub": "A free morning briefing from your inbox and calendar.",
+  "slides": [
+   [
+    "The new Agent tab",
+    "Gemini got one ongoing chat where it handles errands in the background while you keep talking to it."
+   ],
+   [
+    "Your morning briefing",
+    "Every morning it sends a rundown: top priorities, calendar clashes and key updates from your email."
+   ],
+   [
+    "It keeps watch",
+    "It can track up to 5 plans or orders at once, like a flight, and alert you when something changes."
+   ],
+   [
+    "Who gets it",
+    "Free. Rolling out to adults with personal Google accounts in the US, Canada, Australia and South Korea. It asks before sending messages or buying anything."
+   ]
+  ],
+  "source": "Google announcement, Dec 14, 2026, via 9to5Google and WinBuzzer",
+  "caption": "Gemini now sends you a morning briefing from your Gmail and Calendar, and runs errands in the background. Free in the US, Canada, Australia and South Korea. Follow for daily AI news.\n#Gemini #Google #AItools #Productivity",
+  "tiktok_title": "Google's AI now messages you first"
+ },
+ {
+  "key": "c4-astra",
+  "kicker": "OPENAI \u00b7 GPT-6.3",
+  "cover": "OpenAI's new AI can work on *one task for a whole day*",
+  "sub": "Meet GPT-6.3 Astra.",
+  "slides": [
+   [
+    "Fast release",
+    "GPT-6.3 Astra came out Dec 11, less than a month after the previous version."
+   ],
+   [
+    "Persistent mode",
+    "It can keep working on one problem for up to 24 hours. Available in Codex, OpenAI's coding tool, and in beta for developers."
+   ],
+   [
+    "Sees and hears",
+    "It takes in audio and video directly, not just text and pictures."
+   ],
+   [
+    "More usage",
+    "Plus, Pro and Business users get 3x the usage of the last model. Its benchmark wins come from OpenAI's own tests."
+   ]
+  ],
+  "source": "OpenAI release notes, Dec 11, 2026",
+  "caption": "OpenAI's GPT-6.3 Astra can work on a single task for up to 24 hours, and paid users get 3x more usage. Follow for daily AI news.\n#OpenAI #ChatGPT #AI #TechNews",
+  "tiktok_title": "OpenAI's new AI can work on one task all day"
+ },
+ {
+  "key": "c5-custom-gpts",
+  "kicker": "CHATGPT",
+  "cover": "ChatGPT just *shut down* custom GPTs",
+  "sub": "If yours stopped working, here's why.",
+  "slides": [
+   [
+    "What happened",
+    "On Dec 11, custom GPTs stopped running on every ChatGPT plan. OpenAI is replacing them with plugins."
+   ],
+   [
+    "What moved over",
+    "For GPTs that were migrated, the instructions and knowledge files carry over into the new plugin."
+   ],
+   [
+    "What didn't",
+    "The GPT's chosen model and its custom actions don't transfer, and unpublished drafts are left behind."
+   ],
+   [
+    "The exception",
+    "Government (FedRAMP) workspaces and some Enterprise teams get until Feb 28, 2027."
+   ]
+  ],
+  "source": "OpenAI Help Center: custom GPT retirement FAQ",
+  "caption": "Custom GPTs are gone. OpenAI retired them on Dec 11 and is moving everyone to plugins. Did you use any? Follow for daily AI news.\n#ChatGPT #OpenAI #AItools",
+  "tiktok_title": "ChatGPT just shut down custom GPTs"
+ }
+]
