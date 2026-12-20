@@ -1,4 +1,4 @@
-# Daily AI-news carousel playbook (@kenkuac2026 Instagram, @kenkuac TikTok)
+# Daily AI-news carousel playbook (@kenkuac2026 Instagram, @kenkuac TikTok, Facebook Page)
 
 Method from Albert Olgaard's video "How I Turned Claude Into My Full Time Job", adapted.
 
@@ -13,5 +13,5 @@ Method from Albert Olgaard's video "How I Turned Claude Into My Full Time Job", 
 4. **Keep the theme** (dark + orange, `tools/make_slides.py`) for brand recognition. No photos (copyright); text only.
 5. **Captions:** 1–3 sentences + "Follow for daily AI news." + 3–5 hashtags. TikTok title ≤ 90 characters.
 6. **Render + host:** write `YYYY-MM-DD/carousels.json` (fields: key `cN-slug`, kicker, cover, sub, slides [[heading, body]], source, caption, tiktok_title), run `python3 tools/make_slides.py YYYY-MM-DD/carousels.json YYYY-MM-DD`, check a few JPEGs by eye, commit and push to `main`. Public URL: `https://raw.githubusercontent.com/kenkuac/ai-news-carousels/main/YYYY-MM-DD/{ig|tt}/<key>-sN.jpg`.
-7. **Schedule in Metricool** (brand/blogId 9088111, timezone America/Chicago): for each carousel one Instagram post (ig images, instagramData type POST) and one TikTok post (tt images, tiktokData with title, PUBLIC_TO_EVERYONE, autoAddMusic true). Slots 9 AM, 12 PM, 3 PM, 6 PM, 9 PM; skip any slot that already has a post (getScheduledPosts) and keep ≥3 h between posts; best story first.
+7. **Schedule in Metricool** (brand/blogId 9088111, timezone America/Chicago): for each carousel one Instagram post (ig images, instagramData type POST), one Facebook post (same ig images, facebookData type POST) and one TikTok post (tt images, tiktokData with title, PUBLIC_TO_EVERYONE, autoAddMusic true). Slots 9 AM, 12 PM, 3 PM, 6 PM, 9 PM; skip any slot that already has a post (getScheduledPosts) and keep ≥3 h between posts; best story first.
 8. **Report** the 5 stories, times, and anything that failed.
