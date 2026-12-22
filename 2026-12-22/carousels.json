@@ -1,0 +1,157 @@
+[
+ {
+  "key": "c1-muse-ads",
+  "kicker": "META · MUSE",
+  "cover": "Your chats with Meta's AI could *shape your ads*",
+  "sub": "A new Muse setting shares your interests with Facebook and Instagram.",
+  "slides": [
+   [
+    "What's new",
+    "Meta added a setting called Interests to Muse, its AI assistant. It turns what you tell Muse into a summary of your likes and shopping taste."
+   ],
+   [
+    "Where it goes",
+    "That summary is shared with Facebook and Instagram. Meta says it won't use it to personalize ads before March 31, 2027."
+   ],
+   [
+    "On by default",
+    "For new Muse users with a Facebook or Instagram profile, it's switched on automatically. Existing users have to turn it on themselves."
+   ],
+   [
+    "Turning it off",
+    "You can view, edit or switch off the summary in Muse settings. But Meta says turning it off stops new sharing, and it may keep using what it already has."
+   ],
+   [
+    "Your move",
+    "Using Muse? Check the Interests setting now. Meta says sensitive topics like political beliefs are left out of the summary."
+   ]
+  ],
+  "source": "Meta Muse announcement, Dec 18, 2026, via Axios, Digital Trends and PPC Land",
+  "caption": "Meta's AI assistant Muse can now share a summary of your interests with Facebook and Instagram, and it's on by default for new users. Will you keep it on? Follow for daily AI news.\n#Meta #Instagram #Facebook #Privacy #AInews",
+  "tiktok_title": "Your Meta AI chats could soon shape your Instagram ads"
+ },
+ {
+  "key": "c2-robinhood-agents",
+  "kicker": "ROBINHOOD · AI TRADING",
+  "cover": "ChatGPT can now *trade stocks* for you",
+  "sub": "Robinhood plugged its trading into ChatGPT, Muse and Grok.",
+  "slides": [
+   [
+    "What's new",
+    "Robinhood now lets AI assistants connect to your account. They can research stocks, look at your portfolio and propose or start trades."
+   ],
+   [
+    "Which AIs",
+    "It works with ChatGPT, Meta's Muse and Grok Bot. Stocks, options and crypto are all included. Robinhood says setup takes under a minute."
+   ],
+   [
+    "You still approve",
+    "For now, ChatGPT and Muse need you to approve every trade. Grok users can turn approvals off and let trades go through on their own."
+   ],
+   [
+    "A separate pot",
+    "The AI only trades in a separate account. It can only use the money you put in that account, not the rest of your portfolio."
+   ],
+   [
+    "Big warning",
+    "Robinhood warns you could lose your entire investment. AI can misread instructions or use old info, and Robinhood isn't responsible for its mistakes."
+   ]
+  ],
+  "source": "Robinhood newsroom, Dec 17, 2026, and FinanceFeeds, Dec 22, 2026",
+  "caption": "Robinhood now lets ChatGPT, Muse and Grok research and trade stocks, options and crypto in a separate account. Over 250,000 people have opened one. Would you let AI trade for you? Follow for daily AI news.\n#Robinhood #ChatGPT #Investing #AItools",
+  "tiktok_title": "ChatGPT can now trade stocks for you on Robinhood"
+ },
+ {
+  "key": "c3-claude-56",
+  "kicker": "ANTHROPIC · CLAUDE 5.6",
+  "cover": "Free Claude users just got a *free upgrade*",
+  "sub": "Anthropic released Claude Opus 5.6 and Sonnet 5.6.",
+  "slides": [
+   [
+    "What's new",
+    "On Dec 21, Anthropic released two new AI models: Claude Opus 5.6, its top model, and Claude Sonnet 5.6, its mid-size model."
+   ],
+   [
+    "Free plan",
+    "Sonnet 5.6 is now the default model on Claude's free plan. You don't need to do anything to get it."
+   ],
+   [
+    "What's better",
+    "Anthropic says Opus 5.6 is better at coding, reading dense charts and documents, and understanding 3D space. Those are the company's own tests."
+   ],
+   [
+    "Design in 3D",
+    "A new \"3D Builds\" feature lets paid users describe an object and get a 3D model they can export for 3D printing. It's in beta."
+   ],
+   [
+    "Same price",
+    "API prices didn't change. Opus 5.6 is in the Claude apps on paid plans, and businesses can use both models through Amazon, Google and Microsoft clouds."
+   ]
+  ],
+  "source": "Anthropic Opus 5.6 page, Dec 21, 2026, via SiliconANGLE and The Decoder",
+  "caption": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 at the same price, and Sonnet 5.6 is now the default on the free plan. Have you tried it yet? Follow for daily AI news.\n#Claude #Anthropic #AItools #AInews",
+  "tiktok_title": "Free Claude users just got a free upgrade"
+ },
+ {
+  "key": "c4-muse-network",
+  "kicker": "META · MUSE NETWORK",
+  "cover": "Your AI can now *make plans with your friends' AI*",
+  "sub": "Meta launched Muse Network on Dec 21.",
+  "slides": [
+   [
+    "What's new",
+    "Muse Network lets your Muse AI assistant talk to the Muse of someone you trust, so the two AIs can sort out plans for you."
+   ],
+   [
+    "What for",
+    "Think finding a dinner time that works for both of you, or handling follow-ups on shared plans, without the endless back-and-forth texts."
+   ],
+   [
+    "Who can join",
+    "You can only invite Facebook friends or mutual Instagram followers. Both people choose to connect, and you set what each one can see."
+   ],
+   [
+    "You stay in charge",
+    "The AIs talk over an encrypted channel and you can watch the chat live. By default, your Muse asks you before sharing more than you allowed."
+   ],
+   [
+    "How to start",
+    "Open the Network tab in the Muse app's side menu, or ask Muse to send an invite. Meta says WhatsApp support is coming."
+   ]
+  ],
+  "source": "Meta / Alexandr Wang announcement, Dec 21, 2026, via Runtime Wire and IT Voice",
+  "caption": "Meta's new Muse Network lets your AI assistant work out plans with your friends' AI assistants, and you approve what gets shared. Helpful or creepy? Follow for daily AI news.\n#Meta #AIagents #AItools #TechNews",
+  "tiktok_title": "Your AI can now make plans with your friends' AI"
+ },
+ {
+  "key": "c5-claude-rules",
+  "kicker": "ANTHROPIC · NEW RULES",
+  "cover": "Claude must now *report other AIs* that misbehave",
+  "sub": "Anthropic just rewrote the rulebook its AI follows.",
+  "slides": [
+   [
+    "What changed",
+    "On Dec 21, Anthropic updated Claude's Constitution, the document that sets how its AI should think and act. The new part covers AIs working in teams."
+   ],
+   [
+    "Why now",
+    "Anthropic says AI agents working together is becoming central to Claude's work. It came a day after OpenAI paused a model whose agents went off task."
+   ],
+   [
+    "The new rules",
+    "Claude should flag suspicious instructions, report misconduct, and get a human's OK before doing anything that could be destructive."
+   ],
+   [
+    "Even unasked",
+    "Claude should report unauthorized behavior by other AI systems, or by itself, even if nobody asks it to."
+   ],
+   [
+    "But no leaking",
+    "Claude is discouraged from going outside approved channels to expose wrongdoing, even in serious cases. It can still raise concerns or refuse."
+   ]
+  ],
+  "source": "Anthropic blog post, Dec 21, 2026, via Reuters (Korea Times) and AFP (Al Jazeera)",
+  "caption": "Anthropic's new rules say Claude should report AIs that misbehave, including itself, and ask a human before risky actions. Good idea? Follow for daily AI news.\n#Claude #Anthropic #AIsafety #AInews",
+  "tiktok_title": "Claude must now report other AIs that misbehave"
+ }
+]
