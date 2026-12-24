@@ -1,0 +1,153 @@
+[
+ {
+  "key": "c1-chatgpt-sound",
+  "kicker": "OPENAI · CHATGPT",
+  "cover": "ChatGPT can now *make sound effects and music*",
+  "sub": "Type what you want to hear. ChatGPT builds the audio for you.",
+  "slides": [
+   [
+    "What's new",
+    "On Dec 23, OpenAI added sound generation to ChatGPT and Codex. Describe a sound in words and it makes it, in stereo."
+   ],
+   [
+    "What it can make",
+    "Sound effects, background ambience, instrumental music and spoken lines in AI voices. Think rain, a door creak, or a narrator for your video."
+   ],
+   [
+    "What it can't",
+    "No songs, no lyrics, no singing and no cloning real voices. It also can't edit audio you upload."
+   ],
+   [
+    "Who gets it",
+    "All paid ChatGPT plans, starting with Go, on web and desktop. Usage limits apply, and it is not in the API yet."
+   ],
+   [
+    "Why it matters",
+    "Small creators can add pro-style sound to videos, ads and games without buying sound packs or hiring an audio editor."
+   ]
+  ],
+  "source": "OpenAI release notes, Aileron Daily and Crypto Briefing, Dec 23-24, 2026",
+  "caption": "ChatGPT can now make sound effects, background sounds, instrumental music and AI voiceovers from a text prompt. It won't sing or copy real voices. What would you make first? Follow for daily AI news.\n#ChatGPT #OpenAI #AItools #ContentCreator",
+  "tiktok_title": "ChatGPT can now make sound effects and music for you"
+ },
+ {
+  "key": "c2-altman-ai-agency",
+  "kicker": "OPENAI · AI RULES",
+  "cover": "OpenAI's CEO wants a limit on *how smart AI can get*",
+  "sub": "Sam Altman is asking the US government for a new AI watchdog.",
+  "slides": [
+   [
+    "What he said",
+    "On Dec 23, Sam Altman posted on X that the US needs a new federal agency to oversee the most powerful AI."
+   ],
+   [
+    "Why now",
+    "He called it \"an urgent moment for AI\" and said AI models are now \"smarter than people in some important ways.\""
+   ],
+   [
+    "The big idea",
+    "The agency would set limits on what top AI can do. Companies would have to prove it's safe before going past them."
+   ],
+   [
+    "Who it covers",
+    "Only the handful of companies building the most advanced AI. He also wants one national rulebook instead of different rules in every state."
+   ],
+   [
+    "Pushback",
+    "Epic Games CEO Tim Sweeney warned the agency could quickly become partisan and be used to control political speech."
+   ]
+  ],
+  "source": "Analytics India Magazine, Benzinga via Yahoo and The AI Insider, Dec 24, 2026",
+  "caption": "OpenAI CEO Sam Altman wants a new US agency that could eventually cap how smart AI is allowed to get compared to people. Critics say it could turn political. Good idea or not? Follow for daily AI news.\n#OpenAI #SamAltman #AI #AInews",
+  "tiktok_title": "OpenAI's CEO wants a limit on how smart AI can get"
+ },
+ {
+  "key": "c3-figure-dish-robots",
+  "kicker": "ROBOTS · FIGURE AI",
+  "cover": "*400 robots* are washing dishes all day and night",
+  "sub": "Figure built a giant robot kitchen so its humanoids can learn faster.",
+  "slides": [
+   [
+    "What it is",
+    "Robot maker Figure opened \"The Loop,\" where 400 Figure 03 humanoid robots wash dishes and load dishwashers around the clock."
+   ],
+   [
+    "How they learn",
+    "Every 5 minutes, the robots upload what worked and what failed. Figure uses it to improve its AI, then sends the update to every robot."
+   ],
+   [
+    "The goal",
+    "Figure says this is a step toward robots in homes. It talks about 400 robots in 400 homes, and one day millions."
+   ],
+   [
+    "The catch",
+    "Figure has not shared a success rate or a date for home robots. In September, its robots finished home chores only 56% of the time."
+   ]
+  ],
+  "source": "Interesting Engineering and Tech Times, Dec 23-24, 2026",
+  "caption": "Figure now has 400 humanoid robots washing dishes 24/7, and they all learn from each other every 5 minutes. No home launch date yet. Would you let one in your kitchen? Follow for daily AI news.\n#Robots #FigureAI #AI #FutureTech",
+  "tiktok_title": "400 robots are washing dishes 24/7 so they can learn faster"
+ },
+ {
+  "key": "c4-gemini-import",
+  "kicker": "GOOGLE · GEMINI",
+  "cover": "You can now *move your ChatGPT chats* to Gemini",
+  "sub": "Google made it easy to switch AI apps without starting over.",
+  "slides": [
+   [
+    "What's new",
+    "Gemini can now import your chat history and memories from ChatGPT and Claude. It's free."
+   ],
+   [
+    "Move your memory",
+    "Gemini gives you a prompt. Paste it into your old AI app, then paste the answer back into Gemini so it knows your preferences."
+   ],
+   [
+    "Move your chats",
+    "Export your data from ChatGPT or Claude, then upload the .zip file under Import chats. Each file can be up to 5GB."
+   ],
+   [
+    "The fine print",
+    "Only text comes over, not images or files. Imported chats can be used to train Google's AI unless you turn that off."
+   ],
+   [
+    "Who can use it",
+    "Personal Google accounts, age 18+. Not work or school accounts, and not yet in the EU, UK or Switzerland."
+   ]
+  ],
+  "source": "Google Gemini Help, Digital Trends and Let's Data Science, Dec 21, 2026",
+  "caption": "Gemini can now import your chat history and memories from ChatGPT and Claude, so switching AI apps doesn't mean starting over. Would you switch? Follow for daily AI news.\n#Gemini #Google #ChatGPT #AItools",
+  "tiktok_title": "You can now move your ChatGPT chats over to Google Gemini"
+ },
+ {
+  "key": "c5-chatgpt-meeting-dot",
+  "kicker": "OPENAI · AT WORK",
+  "cover": "ChatGPT can now *sit in on your meetings* without joining",
+  "sub": "No bot in the call. It listens through your Mac's audio.",
+  "slides": [
+   [
+    "What's new",
+    "Since Dec 22, ChatGPT's \"dot\" assistant can follow your meetings live by listening to your computer's audio. No bot joins the call."
+   ],
+   [
+    "During the call",
+    "You can privately ask it questions. If you promise something out loud, it can offer a follow-up for you to review."
+   ],
+   [
+    "After the call",
+    "You get meeting notes and action items, saved in ChatGPT."
+   ],
+   [
+    "Get consent",
+    "OpenAI says to get everyone's permission first. Other people in the call are not notified by the dot itself."
+   ],
+   [
+    "Who gets it",
+    "Eligible ChatGPT Business and Enterprise users in the Mac desktop app. Enterprise admins must turn it on first."
+   ]
+  ],
+  "source": "OpenAI ChatGPT release notes and The AI GTM Collective, Dec 22-23, 2026",
+  "caption": "ChatGPT can now take notes in your meetings by listening through your Mac, with no bot joining the call. Always ask everyone first. Would you use it? Follow for daily AI news.\n#ChatGPT #OpenAI #SmallBusiness #Productivity",
+  "tiktok_title": "ChatGPT can now take notes in your meetings without joining"
+ }
+]
